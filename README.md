@@ -1,38 +1,97 @@
-EX-04 Slot Time Table using CSS and HTML
+# EX02 - TIME TABLE
 
-AIM
+## Date:
 
-To write a html webpage page to display your slot timetable.
+## AIM
 
-ALGORITHM
+To write an HTML webpage to display the slot timetable using Django.
 
-STEP 1
-Create a Django-admin Interface.
+## ALGORITHM
 
-STEP 2
-Create an App inside the Django project.
+### STEP 1
 
-STEP 2
-Create a static folder uder the created App and insert HTML code.
+Create a Django project and configure the Django admin interface.
 
-STEP 3
-Create a simple table using <table> tag in html with the relevant attributes.
+### STEP 2
 
-STEP 4
-Add rows using table row tag.
+Create an application inside the Django project.
 
-STEP 5
-Add your course schedule using table tag.
+### STEP 3
 
-STEP 6
-Execute the program using runserver command.
+Create a static folder under the created application and insert the HTML code.
 
-PROGRAM
+### STEP 4
 
-OUTPUT
+Create a table using the `<table>` tag in HTML with the relevant attributes.
 
-RESULT
+### STEP 5
 
-The program for creating slot timetable using basic HTML tags is executed successfully.
+Add rows using the `<tr>` tag and headings using the `<th>` tag.
 
+### STEP 6
+
+Add the course schedule using the `<td>` tag.
+
+### STEP 7
+
+Use `rowspan` and `colspan` attributes to merge the required cells and apply CSS for styling.
+
+### STEP 8
+
+Configure URL routing to display the static HTML webpage.
+
+### STEP 9
+
+Execute the program using the Django runserver command.
+
+## PROGRAM
+
+### settings.py
+
+```python
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'timetable',
+]
+```
+
+### urls.py
+
+```python
+from django.contrib import admin
+from django.urls import path
+from django.views.generic import RedirectView
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', RedirectView.as_view(
+        url='/static/index.html',
+        permanent=False
+    )),
+]
+```
+
+### HTML Program
+
+The slot timetable is designed using HTML table elements and CSS styling. The timetable displays the weekly course schedule from Monday to Saturday, including course timings, lunch break, subject abbreviations and course details.
+
+
+
+### Execution Command
+
+```bash
+python manage.py runserver
+```
+
+## OUTPUT
+<img width="1920" height="1014" alt="output" src="https://github.com/user-attachments/assets/17263fdd-641f-434f-8165-568e006c8fd6" />
+
+## RESULT
+
+The program for creating a slot timetable using basic HTML tags and CSS was executed successfully using the Django development server.
 
