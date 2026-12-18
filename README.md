@@ -89,7 +89,8 @@ python manage.py runserver
 ```
 
 ## OUTPUT
-<img width="1920" height="1014" alt="output" src="https://github.com/user-attachments/assets/024566dc-0a9c-4ed0-a5a7-22773e4f7b1c" />
+
+<img width="1920" height="970" alt="output (2)" src="https://github.com/user-attachments/assets/dbeca45d-46fb-40ac-886c-5497ac1fa272" />
 
 
 ## RESULT
